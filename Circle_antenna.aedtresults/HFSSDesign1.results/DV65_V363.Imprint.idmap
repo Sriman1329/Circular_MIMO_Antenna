@@ -1,0 +1,25 @@
+$begin 'imprintInfo'
+	FileVersion='2025R2'
+	$begin 'imprintIDMap'
+	$end 'imprintIDMap'
+	$begin 'PartsInfo'
+		Part(18, 'Substrate', -1, 6, 28, 30, 31, 32, 29, 33)
+		Part(55, 'Ground', -1, 1, 65)
+		Part(103, 'Feed1', -1, 1, 113)
+		Part(153, 'Port', -1, 1, 163)
+		Part(165, 'Radiation_box', -1, 6, 175, 177, 178, 179, 176, 180)
+		Part(208, 'Feed1_1', -1, 1, 209)
+		Part(236, 'Feed1_2', -1, 1, 237)
+		Part(264, 'Feed1_3', -1, 1, 265)
+		Part(293, 'Ground_1', -1, 1, 294)
+		Part(312, 'Ground_2', -1, 1, 313)
+		Part(331, 'Ground_3', -1, 1, 332)
+		Part(351, 'Port_1', -1, 1, 352)
+		Part(362, 'Port_2', -1, 1, 363)
+		Part(373, 'Port_3', -1, 1, 374)
+	$end 'PartsInfo'
+	$begin 'PartAddtionalPiecesInfo'
+	$end 'PartAddtionalPiecesInfo'
+	$begin 'faceImprintInfo'
+	$end 'faceImprintInfo'
+$end 'imprintInfo'

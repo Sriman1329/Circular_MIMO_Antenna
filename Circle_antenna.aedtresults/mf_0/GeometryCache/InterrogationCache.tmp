@@ -1,0 +1,127 @@
+$begin 'InterrogationCache'
+	Version=1
+	$begin 'ValidationStatus'
+		$begin 'Options'
+			EntityCheckLevel='Strict'
+			IgnoreUnclassifiedObjects=false
+			SkipIntersectionChecks=false
+		$end 'Options'
+		Status=false
+	$end 'ValidationStatus'
+	$begin 'BodyCaches'
+		$begin '18'
+			$begin 'BoundingBox'
+				Low[3: -25, -25, 0]
+				High[3: 25, 25, 0.80000000000000004]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '18'
+		$begin '55'
+			$begin 'BoundingBox'
+				Low[3: -25, -25, 0]
+				High[3: 0, -15.000000000000002, 0]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '55'
+		$begin '103'
+			$begin 'BoundingBox'
+				Low[3: -17.199999999999999, -25, 0.80000000000000004]
+				High[3: -7.8000000000000016, -1.6000000000000014, 0.80000000000000004]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '103'
+		$begin '153'
+			$begin 'BoundingBox'
+				Low[3: -14.499999999999998, -25, -6.9388939039072284e-16]
+				High[3: -10.5, -25, 0.79999999999999927]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '153'
+		$begin '165'
+			$begin 'BoundingBox'
+				Low[3: -55, -55, -30]
+				High[3: 55, 55, 30]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '165'
+		$begin '208'
+			$begin 'BoundingBox'
+				Low[3: 1.6000000000000001, -17.199999999999999, 0.80000000000000004]
+				High[3: 25, -7.8000000000000016, 0.80000000000000004]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '208'
+		$begin '236'
+			$begin 'BoundingBox'
+				Low[3: 7.8000000000000016, 1.5999999999999985, 0.80000000000000004]
+				High[3: 17.199999999999999, 24.999999999999996, 0.80000000000000004]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '236'
+		$begin '264'
+			$begin 'BoundingBox'
+				Low[3: -24.999999999999996, 7.8000000000000016, 0.80000000000000004]
+				High[3: -1.5999999999999985, 17.199999999999999, 0.80000000000000004]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '264'
+		$begin '293'
+			$begin 'BoundingBox'
+				Low[3: 15.000000000000002, -25, 0]
+				High[3: 25, 0, 0]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '293'
+		$begin '312'
+			$begin 'BoundingBox'
+				Low[3: 5.5511151231257827e-15, 14.999999999999996, 0]
+				High[3: 25.000000000000004, 24.999999999999993, 0]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '312'
+		$begin '331'
+			$begin 'BoundingBox'
+				Low[3: -24.999999999999993, 1.3877787807814457e-15, 0]
+				High[3: -14.999999999999996, 25, 0]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '331'
+		$begin '351'
+			$begin 'BoundingBox'
+				Low[3: 25, -14.500000000000002, -6.9388939039072284e-16]
+				High[3: 25, -10.5, 0.79999999999999927]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '351'
+		$begin '362'
+			$begin 'BoundingBox'
+				Low[3: 10.500000000000004, 24.999999999999996, 0]
+				High[3: 14.500000000000002, 24.999999999999996, 0.80000000000000004]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '362'
+		$begin '373'
+			$begin 'BoundingBox'
+				Low[3: -24.999999999999996, 10.500000000000005, 0]
+				High[3: -24.999999999999996, 14.500000000000007, 0.80000000000000004]
+				Exact=true
+				Valid=true
+			$end 'BoundingBox'
+		$end '373'
+	$end 'BodyCaches'
+	$begin 'IntersectionCaches'
+	$end 'IntersectionCaches'
+$end 'InterrogationCache'
